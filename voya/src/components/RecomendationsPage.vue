@@ -105,6 +105,9 @@
   </Teleport>
 </template>
 <script setup>
+import '../css/NavBar.css'
+import '../css/RecomendationsPage.css'
+import '../css/Trips.css'
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
@@ -241,7 +244,3 @@ onMounted(async () => {
   }
 })
 </script>
-
-<style src="../css/NavBar.css"></style>
-<style src="../css/RecomendationsPage.css"></style>
-<style src="../css/Trips.css"></style>

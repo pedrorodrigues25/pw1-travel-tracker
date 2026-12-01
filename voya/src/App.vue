@@ -3,7 +3,6 @@
 </template>
 
 <script setup>
+import './style.css'
 // Root simply renders the current route view.
 </script>
-
-<style src="./style.css"></style>

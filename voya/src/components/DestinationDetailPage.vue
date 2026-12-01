@@ -41,6 +41,7 @@
 </template>
 
 <script setup>
+import '../css/DestinationDetailPage.css'
 import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
@@ -125,5 +126,3 @@ onMounted(async () => {
   await loadWikiInfo()
 })
 </script>
-
-<style src="../css/DestinationDetailPage.css"></style>

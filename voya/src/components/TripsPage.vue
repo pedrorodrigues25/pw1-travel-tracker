@@ -241,6 +241,8 @@
 </template>
 
 <script setup>
+import '../css/NavBar.css'
+import '../css/Trips.css'
 // @vue/component
 defineOptions({ name: 'TripsPage' })
 import { reactive, ref, watch, computed } from 'vue'
@@ -553,6 +555,3 @@ window.addEventListener('beforeunload', () => {
   if (user && user.email) selections.save(user.email)
 })
 </script>
-
-<style src="../css/NavBar.css"></style>
-<style src="../css/Trips.css"></style>

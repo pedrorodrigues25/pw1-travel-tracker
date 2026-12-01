@@ -222,6 +222,8 @@
 </template>
 
 <script setup>
+import '../css/NavBar.css'
+import '../css/FriendsPage.css'
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
@@ -461,6 +463,3 @@ onMounted(() => {
   loadFriendsData()
 })
 </script>
-
-<style src="../css/NavBar.css"></style>
-<style src="../css/FriendsPage.css"></style>

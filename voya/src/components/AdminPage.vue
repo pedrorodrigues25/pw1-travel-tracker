@@ -185,6 +185,7 @@
 </template>
 
 <script setup>
+import '../css/AdminPage.css'
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
@@ -414,5 +415,3 @@ onMounted(() => {
   loadInterests()
 })
 </script>
-
-<style src="../css/AdminPage.css"></style>

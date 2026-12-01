@@ -39,6 +39,7 @@
 </template>
 
 <script setup>
+import '../css/InterestsForm.css'
 import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
@@ -89,5 +90,3 @@ function goBack() {
   router.push('/register')
 }
 </script>
-
-<style src="../css/InterestsForm.css"></style>

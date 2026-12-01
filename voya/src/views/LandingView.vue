@@ -145,6 +145,7 @@
 </template>
 
 <script setup>
+import '../css/LandingPage.css'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
 
@@ -177,5 +178,3 @@ const badges = [
 const topBadges = badges.slice(0, 3)
 const bottomBadges = badges.slice(3, 5)
 </script>
-
-<style src="../css/LandingPage.css"></style>

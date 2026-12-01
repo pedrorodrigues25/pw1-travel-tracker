@@ -232,6 +232,7 @@
 </template>
 
 <script setup>
+import '../css/ProfilePage.css'
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
@@ -444,5 +445,3 @@ async function saveInterests() {
   object-fit: cover;
 }
 </style>
-
-<style src="../css/ProfilePage.css"></style>

@@ -42,6 +42,8 @@
 </template>
 
 <script setup>
+import '../style.css'
+import '../css/RegisterForm.css'
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/auth'
@@ -96,6 +98,3 @@ async function submit() {
   }
 }
 </script>
-
-<style src="../style.css"></style>
-<style src="../css/RegisterForm.css"></style>
